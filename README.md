@@ -7,7 +7,7 @@
 [![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=FeresUndiGod_NSCLABS&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=FeresUndiGod_NSCLABS)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=FeresUndiGod_NSCLABS&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=FeresUndiGod_NSCLABS)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=FeresUndiGod_NSCLABS&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=FeresUndiGod_NSCLABS)
-
+ 
 Цей репозиторій використовується для курсу **реінжиніринг ПЗ**. 
 Мета — провести комплексний реінжиніринг спадкового коду NetSdrClient, включаючи рефакторинг архітектури, покращення якості коду, впровадження сучасних практик розробки та автоматизацію процесів контролю якості через CI/CD пайплайни.
 
