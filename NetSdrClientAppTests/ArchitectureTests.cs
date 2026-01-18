@@ -2,7 +2,7 @@ using NetArchTest.Rules;
 using Xunit;
 using NetSdrClientApp.Networking; // Переконайся, що цей namespace правильний для твого проекту
 using System.Reflection;
-
+ 
 namespace NetSdrClientAppTests
 {
     public class ArchitectureTests
